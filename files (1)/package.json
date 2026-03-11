@@ -1,0 +1,23 @@
+{
+  "name": "solana-sniper-pro",
+  "version": "2.0.0",
+  "description": "Multi-user Solana sniper bot with 1% profit fee",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.91.8",
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.6.8",
+    "bs58": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "winston": "^3.13.0",
+    "better-sqlite3": "^9.4.3",
+    "node-cron": "^3.0.3"
+  }
+}
